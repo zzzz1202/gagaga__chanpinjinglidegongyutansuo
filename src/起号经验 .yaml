@@ -1,32 +1,58 @@
-$schema: Slideshow
+$schema: Dialog
 
-幻灯片:
-  标题: PPT
-  
-  脚标: true
-  
+对话:
+  标题: 对话标题
+
+  人物列表:
+    - 姓名: gagaga  #第一个人物昵称
+      地址: https://static.cleword.cn/uploads/3c1fe85f/ystobYuTxXEtLiX3d98Gr.webp.jpg
+                #图片可以通过上方工具栏的图片功能上传
+    - 姓名: 希希
+      方向: right   
+      地址: https://static.cleword.cn/uploads/3c1fe85f/1sSD9zRp8oeyZ5oPL4gFC.webp.png
+    - 姓名: 秋阳
+      方向: right   
+      地址: https://static.cleword.cn/uploads/3c1fe85f/xe5tXMZEffd-TcCCbw0pk.webp.png
+
+    - 姓名: 花花
+      方向: right   
+      地址: https://static.cleword.cn/uploads/3c1fe85f/7Hq4ZHv6_eywyM9YTITGn.webp.png
+
+    - 姓名: 姗姗
+      方向: right   
+      地址: https://static.cleword.cn/uploads/3c1fe85f/biSe5uy7_pPd9Gm-900hh.webp.png
+
   内容:
+     - 发言:
+        谁: gagaga 
+        说:
+        - 如果你想看正确的理论的起号经验，我们已经做了两门课程了。你可以找希希，去看这两门课。
+     - 发言:
+        谁: 希希 
+        说:
+        - 🙋‍♀️找我找我。市售3980，限时内部价0元购。
+    
+     - 发言:
+        谁: gagaga 
+        说:
+        - 但是，在做公域这件事上，我们就是很典型的那种...
+    
+     - 引用:
+        文本: 道理都懂了，依旧过不好这一生。
+        出处: 鲁迅说这不是我说的
 
-    - 文本: |
-        ## 可以有一些更灵活的配置
+     - 发言:
+        谁: gagaga 
+        说:
+        - 所以，在这里，我们能够给你分享的，就只有我们实打实的踩坑的经验。
+      
+     - 发言:
+        谁: 秋阳
+        说:
+        - 我们无法给出你要做什么的经验，但我们可以给出你**不要做什么**的经验
+
+      
         
-    - 故事:
-        - 布局:
-            可视宽度: 大
-        - 文本:
-            内容: 标题
-            尺寸: 7
-            字宽: 6
-            对齐: 居中
-        - 文本:
-            内容: 这里是一些内容 可以进行对齐的调整，现在是居左
-            对齐: 居左
-        - 图片:
-            路径: https://res.pandateacher.com/cfxy-19-2019626204216.png
-            尺寸: 7
-            对齐: 居左
-        - 文本:
-            内容: 这是一段默认居中的文字
+        
 
 
-    - 调用: 目录
