@@ -1,6 +1,10 @@
 {
-  "input": "src",
+  "name": "产品经理的公域探索",
+  "description": "一点小小经验",
+  "version": "0.0.1",
   "main": "main",
+  "input": "src",
+  "output": "out",
   "schema": {
     "url": "https://cleword.cn/modelling/surfer/schema"
   },
@@ -8,8 +12,5 @@
     "name": "Surfer",
     "url": "https://cleword.cn/client/surfer/#/system"
   },
-  "version": "0.0.1",
-  "output": "out",
-  "name": "产品经理的公域探索",
-  "description": ""
+  "cover": "https://static.cleword.cn/uploads/3c1fe85f/oeQgDtSMNmu-jmEj0V--L.webp.png"
 }
