@@ -36,30 +36,36 @@ $schema: Dialog
         - 我是这个项目的罪魁祸首（负责人）gaga。
         - 先给大家介绍我们本次项目组的所有成员
     
-    - 发言: 
-        谁: 希希
-        说: 
-        - 我是人人都爱的希希
+    - 人物简介:
+      - 姓名: 希希
+        链接: https://static.cleword.cn/uploads/3c1fe85f/1sSD9zRp8oeyZ5oPL4gFC.webp.png
+        标题: 猜猜我是谁
+        简介: 我是人人都爱的希希
+        详情: 这个家没有我，得散
+      - 姓名: 秋阳
+        链接: https://static.cleword.cn/uploads/3c1fe85f/xe5tXMZEffd-TcCCbw0pk.webp.png
+        标题: 这次知道我是谁了吧
+        简介: 我是唯一没有昵称的秋阳
+        详情: 我外冷内热
+      - 姓名: 花花
+        链接: https://static.cleword.cn/uploads/3c1fe85f/7Hq4ZHv6_eywyM9YTITGn.webp.png
+        标题: 这次知道我是谁了吧
+        简介: 我是平等爱所有人的花花
+        详情: 谁称呼我大名，我跟谁急  
+      - 姓名: 姗姗
+        链接: https://static.cleword.cn/uploads/3c1fe85f/biSe5uy7_pPd9Gm-900hh.webp.png
+        标题: 这次知道我是谁了吧
+        简介: 我是情绪稳定的姗姗
+        详情: 戴上口罩就换个马甲
+      - 姓名: 小渔
+        链接: https://static.cleword.cn/images/51wCWhPxfG3HN0vqnQ1Lz.png
+        标题: 这次知道我是谁了吧
+        简介: 我是暂时退出项目的小渔
+        详情: 哈哈
+        
     
-    - 发言:
-        谁: 秋阳
-        说:
-          - 我是唯一没有昵称的秋阳
-
-    - 发言:
-        谁: 花花
-        说:
-          - 我是平等地爱所有人的花花
-
-    - 发言:
-        谁: 姗姗
-        说:
-          - 我是情绪稳定的姗姗
-
-    - 发言:
-        谁: 小渔
-        说:
-          - 我是暂时退出项目的小渔
+   
+    
 
     - 发言: 
         谁: gaga
