@@ -4,7 +4,7 @@ $schema: Dialog
   标题: 对话标题
 
   人物列表:
-    - 姓名: gagaga  #第一个人物昵称
+    - 姓名: gaga #第一个人物昵称
       地址: https://static.cleword.cn/uploads/3c1fe85f/ystobYuTxXEtLiX3d98Gr.webp.jpg
                 #图片可以通过上方工具栏的图片功能上传
     - 姓名: 希希
@@ -24,7 +24,7 @@ $schema: Dialog
 
   内容:
     - 发言:
-        谁: gagaga 
+        谁: gaga
         说:
         - 怎么？你也想做公域？桥豆麻袋！我们先来做个测试吧！
     
@@ -207,3 +207,5 @@ $schema: Dialog
             说:
             - 有一种爱叫做放手~ 如果你决定了不再做公域，那就不要再眼红别人了哈！
             - 不过，如果你的现实情况有变，可以再重新测试一遍哦。
+    
+    - 跳转: 起号经验
