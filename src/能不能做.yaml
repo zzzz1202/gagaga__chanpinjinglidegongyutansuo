@@ -4,23 +4,29 @@ $schema: Dialog
   标题: 对话标题
 
   人物列表:
-    - 姓名: gaga #第一个人物昵称
+    - 姓名: gaga  #第一个人物昵称
       地址: https://static.cleword.cn/uploads/3c1fe85f/ystobYuTxXEtLiX3d98Gr.webp.jpg
                 #图片可以通过上方工具栏的图片功能上传
     - 姓名: 希希
       方向: right   
       地址: https://static.cleword.cn/uploads/3c1fe85f/1sSD9zRp8oeyZ5oPL4gFC.webp.png
+      颜色: 主题蓝
+
     - 姓名: 秋阳
       方向: right   
       地址: https://static.cleword.cn/uploads/3c1fe85f/xe5tXMZEffd-TcCCbw0pk.webp.png
+      颜色: 天空蓝
 
     - 姓名: 花花
       方向: right   
       地址: https://static.cleword.cn/uploads/3c1fe85f/7Hq4ZHv6_eywyM9YTITGn.webp.png
+      颜色: 浅蓝色
 
     - 姓名: 姗姗
       方向: right   
       地址: https://static.cleword.cn/uploads/3c1fe85f/biSe5uy7_pPd9Gm-900hh.webp.png
+      颜色: 绿色
+
 
   内容:
     - 发言:
